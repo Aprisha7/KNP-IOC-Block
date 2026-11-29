@@ -1,0 +1,2 @@
+# Add one malicious domain per line (no http:// or path)
+# Example: bad-domain-example.com
