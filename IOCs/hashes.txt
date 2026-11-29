@@ -1,0 +1,2 @@
+# Add one MD5 (32 chars), SHA1 (40 chars), or SHA256 (64 chars) hash per line
+# Example: 44d88612fea8a8f36de82e1278abb02f
