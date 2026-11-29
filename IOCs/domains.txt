@@ -1,2 +1,19 @@
-# Add one malicious domain per line (no http:// or path)
-# Example: bad-domain-example.com
+.beta666888.cc
+.a2.xlopz.cn
+.hypernovaguys.com
+.virtual.cloud-webinar.com
+.google.webinar-cloud.com
+.accenture.international-interviews.com
+.nvidia.feedback-study.com
+.accenture.company-interviews.com
+.spacexgrok.company-mission.com
+.cocacola-company.interviewscompany.com
+.cocacolacareershub.com
+.adsbillinghub.com
+.account-secure.net
+.dtek.info
+.kyivstar.support
+.ukrtelecom.info
+.vodafone.best
+.privat24.org
+.lifecell.support
