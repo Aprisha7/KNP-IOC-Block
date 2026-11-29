@@ -431,3 +431,8 @@
 .webhook.site
 .files.catbox.moe
 .167.148.201.224
+.nyxservicos.com
+.bestnews4u.com
+.niagentech.com
+.dvacontabil.com
+.carlosmarket.com
