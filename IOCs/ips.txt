@@ -1,2 +1,4 @@
 # Add one malicious IPv4 address or CIDR per line
 # Example: 198.51.100.42
+64.226.94.90
+192.3.31.148
