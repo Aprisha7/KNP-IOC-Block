@@ -901,3 +901,5 @@
 .5.255.127.15
 .103.146.23.241
 .103.149.29.38
+.td-pool-01.f1push-eino.workers.dev
+.www.td-pool-01.f1push-eino.workers.dev
